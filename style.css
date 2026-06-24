@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1f1f2e, #0b0b10);
+  font-family: Arial;
+  color: white;
+}
+
+.player {
+  width: 340px;
+  padding: 25px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.controls button {
+  background: #2a2a3a;
+  border: none;
+  color: white;
+  padding: 12px;
+  margin: 5px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #3f3f5a;
+}
+
+#progress {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.volume {
+  margin-top: 10px;
+}
+
+.uploadBtn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px;
+  background: #3a3a55;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.uploadBtn:hover {
+  transform: scale(1.03);
+}
+
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#playlist li {
+  background: #1d1d2b;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#playlist li:hover {
+  background: #33334d;
+}

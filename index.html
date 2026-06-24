@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="player">
+
+  <div class="title">🎵 <span id="songTitle">Нет трека</span></div>
+
+  <audio id="audio"></audio>
+
+  <!-- прогресс -->
+  <input type="range" id="progress" value="0" min="0" max="100"/>
+
+  <div class="time">
+    <span id="currentTime">0:00</span>
+    <span id="duration">0:00</span>
+  </div>
+
+  <!-- кнопки -->
+  <div class="controls">
+    <button id="prev">⏮</button>
+    <button id="play">▶</button>
+    <button id="next">⏭</button>
+  </div>
+
+  <!-- громкость -->
+  <div class="volume">
+    🔊 <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5"/>
+  </div>
+
+  <!-- загрузка музыки -->
+  <div class="upload">
+    <label for="fileInput" class="uploadBtn">+ Добавить музыку</label>
+    <input type="file" id="fileInput" accept="audio/*" multiple hidden>
+  </div>
+
+  <!-- плейлист -->
+  <ul id="playlist"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
